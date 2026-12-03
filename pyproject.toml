@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igris-vrds"
+version = "0.1.0"
+description = "A private, permission-bounded foundation for the VRDS IGRIS assistant."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+igris = "igris.app:main"
+
+[tool.setuptools.package-data]
+igris = ["static/*"]
